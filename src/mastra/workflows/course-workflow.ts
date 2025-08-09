@@ -1,5 +1,6 @@
 import { createStep, createWorkflow } from "@mastra/core/workflows";
 import { z } from "zod";
+import { lintJson } from "../tools/json-lint-tool";
 
 function extractJson(text: string): string {
   if (!text) return "{}";
@@ -75,7 +76,7 @@ const lessonOutputSchema = z.object({
     ),
   }),
   keyTakeaways: z.array(z.string()),
-  html: z.string(),
+  content: z.string(),
 });
 
 const evaluationSchema = z.object({
@@ -121,7 +122,9 @@ const generateOutline = createStep({
       { role: "user", content: inputData.refinedPrompt },
     ]);
     const jsonText = extractJson(String(res.text ?? ""));
-    const outline = outlineSchema.parse(JSON.parse(jsonText));
+    const lint = lintJson("outline", jsonText);
+    if (!lint.ok) throw new Error(`Outline JSON invalid: ${lint.errors?.join("; ")}`);
+    const outline = lint.data as z.infer<typeof outlineSchema>;
     return { refinedPrompt: inputData.refinedPrompt, chapterIndex: inputData.chapterIndex, outline };
   },
 });
@@ -159,8 +162,11 @@ const generateLessons = createStep({
     const chapter = inputData.outline.chapters[safeIndex];
     for (const lesson of chapter.lessons) {
       const payload = {
-        chapterTitle: chapter.title,
-        lesson,
+        title: chapter.title,
+        lesson: {
+          title: lesson.title,
+          objectives: lesson.objectives,
+        },
         context: {
           topic: inputData.outline.topic,
           audience: inputData.outline.audience,
@@ -172,7 +178,9 @@ const generateLessons = createStep({
         { role: "user", content: JSON.stringify(payload) },
       ]);
       const jsonText = extractJson(String(res.text ?? ""));
-      const lessonJson = lessonOutputSchema.parse(JSON.parse(jsonText));
+      const lint = lintJson("lesson", jsonText);
+      if (!lint.ok) throw new Error(`Lesson JSON invalid: ${lint.errors?.join("; ")}`);
+      const lessonJson = lint.data as z.infer<typeof lessonOutputSchema>;
       results.push(lessonJson);
     }
     return { refinedPrompt: inputData.refinedPrompt, outline: inputData.outline, lessons: results };
@@ -221,7 +229,7 @@ export const courseWorkflow = createWorkflow({
   .then(generateOutline)
   .then(selectChapter)
   .then(generateLessons)
-  .then(evaluateCourse);
+  // .then(evaluateCourse);
 
 courseWorkflow.commit();
 

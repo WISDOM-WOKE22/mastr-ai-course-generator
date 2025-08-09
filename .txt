@@ -1,0 +1,309 @@
+{
+  "refinedPrompt": "Create a comprehensive course on Principles of Economics targeting undergraduate students with some basic understanding of social sciences. The course should be designed for intermediate learners, assuming a foundational knowledge of basic economic concepts. The scope should cover both microeconomics and macroeconomics fundamentals. The course must include a minimum of 8 chapters. Each chapter should comprise at least 3 pragmatic lesson topics that incorporate real-world examples, case studies, and practical applications. Ensure the course content is relevant to contemporary economic issues, including globalization, market structures, fiscal policies, and international trade, with an emphasis on analytical thinking and problem-solving skills.",
+  "outline": {
+    "topic": "Principles of Economics",
+    "audience": "Undergraduate students with basic social science background",
+    "level": "Intermediate",
+    "chapters": [
+      {
+        "title": "Foundations of Micro and Macro Economic Analysis",
+        "description": "An integrated exploration of core microeconomic and macroeconomic concepts, linking theory to contemporary real-world issues such as globalization, market structures, fiscal policy, and international trade.",
+        "lessons": [
+          {
+            "title": "Supply, Demand, and Market Equilibrium in a Globalized Economy",
+            "objectives": [
+              "Analyze how global supply chains affect market equilibrium",
+              "Apply demand‑supply analysis to real‑world case studies (e.g., semiconductor shortages)",
+              "Evaluate the impact of trade policies on price and quantity"
+            ],
+            "keyConcepts": [
+              "Law of demand and supply",
+              "Market equilibrium",
+              "Global supply chains",
+              "Trade policy effects"
+            ]
+          },
+          {
+            "title": "Market Structures and Competitive Strategy",
+            "objectives": [
+              "Identify characteristics of perfect competition, monopolistic competition, oligopoly, and monopoly",
+              "Assess real‑world examples such as tech platforms, airline industry, and pharmaceutical markets",
+              "Use game‑theoretic reasoning to predict firm behavior in oligopolistic markets"
+            ],
+            "keyConcepts": [
+              "Market structures",
+              "Competitive strategy",
+              "Game theory",
+              "Regulatory implications"
+            ]
+          },
+          {
+            "title": "Fiscal Policy, Public Debt, and Economic Stabilization",
+            "objectives": [
+              "Explain the role of fiscal policy in macroeconomic stabilization",
+              "Analyze case studies of fiscal stimulus during economic crises (e.g., COVID‑19 response)",
+              "Calculate the multiplier effect and evaluate policy effectiveness"
+            ],
+            "keyConcepts": [
+              "Fiscal policy",
+              "Government spending and taxation",
+              "Multiplier effect",
+              "Economic stabilization"
+            ]
+          },
+          {
+            "title": "International Trade and Comparative Advantage",
+            "objectives": [
+              "Apply the theory of comparative advantage to real‑world trade patterns",
+              "Interpret trade data and assess the impact of tariffs and trade agreements",
+              "Develop policy recommendations for enhancing trade competitiveness"
+            ],
+            "keyConcepts": [
+              "Comparative advantage",
+              "Trade balance",
+              "Tariffs and trade agreements",
+              "Policy analysis"
+            ]
+          },
+          {
+            "title": "Macroeconomic Indicators and Policy Decision‑Making",
+            "objectives": [
+              "Interpret key macroeconomic indicators (GDP, inflation, unemployment) in current contexts",
+              "Use data to evaluate monetary and fiscal policy decisions",
+              "Solve problem‑sets involving macroeconomic forecasting"
+            ],
+            "keyConcepts": [
+              "GDP and growth",
+              "Inflation and unemployment",
+              "Monetary policy",
+              "Economic forecasting"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "lessons": [
+    {
+      "chapterTitle": "Foundations of Micro and Macro Economic Analysis",
+      "lessonTitle": "Supply, Demand, and Market Equilibrium in a Globalized Economy",
+      "estimatedTimeMins": 45,
+      "sections": [
+        {
+          "heading": "Global Supply Chains and Market Equilibrium",
+          "content": "Global supply chains introduce additional layers of cost, time, and risk that shift both supply and demand curves. Changes in transportation costs, labor availability, and geopolitical events can shift the supply curve, while consumer preferences and income changes affect demand. Understanding these shifts is essential for analyzing market equilibrium in a global context."
+        },
+        {
+          "heading": "Case Study: Semiconductor Shortage",
+          "content": "The recent semiconductor shortage illustrates how disruptions in a key component can shift the supply curve leftward, raising prices and reducing quantity. Factors such as pandemic‑related factory shutdowns, geopolitical tensions, and sudden demand spikes for electronics all contributed to a supply shock. Analyzing the shift helps predict price changes and informs policy responses."
+        },
+        {
+          "heading": "Trade Policies and Market Outcomes",
+          "content": "Trade policies—tariffs, quotas, and subsidies—directly affect supply and demand. A tariff on imported goods raises the effective price, shifting the supply curve upward (or left) for domestic consumers, while a subsidy can shift the supply curve downwards, increasing quantity supplied. Understanding these effects helps evaluate policy impacts on market equilibrium."
+        },
+        {
+          "heading": "Applying Analysis to Policy Decisions",
+          "content": "By applying demand‑supply analysis, students can evaluate policy proposals, such as adjusting tariffs on imported electronics or providing subsidies for domestic production. The analysis helps predict how price and quantity will respond, guiding evidence‑based decision making.\n\n<pre><code class=\"language-python\">def equilibrium_price(a, b, c, d):\n    # Demand: Qd = a - b*P\n    # Supply: Qs = c + d*P\n    # Solve for P where Qd = Qs\n    # P = (a - c) / (b + d)\n    return (a - c) / (b + d)\n</code></pre>"
+        }
+      ],
+      "examples": [
+        "Semiconductor shortage in 2021 caused a leftward shift in the supply curve for consumer electronics, raising prices.",
+        "Tariff on imported steel shifts the supply curve for automobile manufacturers, increasing production costs.",
+        "Export subsidy for wheat shifts the supply curve outward, lowering domestic prices and increasing quantity sold.",
+        "Trade embargo on oil leads to a rightward shift in the demand curve for renewable energy technologies."
+      ],
+      "assessmentQuestions": [
+        "Multiple Choice: If a tariff raises the price of imported smartphones, which curve shifts and in which direction? A) Supply leftward B) Supply rightward C) Demand leftward D) Demand rightward",
+        "Short Answer: Explain how a sudden disruption in a global supply chain can affect market equilibrium for a product.",
+        "Scenario: A country imposes a 10% tariff on imported semiconductor chips. Predict the likely impact on the price and quantity of smartphones in that country.",
+        "Multiple Choice: A subsidy to domestic producers of solar panels would most likely cause which of the following? A) Increase in price B) Decrease in quantity C) Shift of supply curve to the right D) Shift of demand curve to left"
+      ],
+      "codeExamples": [
+        {
+          "language": "python",
+          "description": "Calculates the equilibrium price given linear demand (Q = a - bP) and supply (Q = c + dP) functions, supporting the objective of applying demand‑supply analysis.",
+          "code": "def equilibrium_price(a, b, c, d):\n    # Demand: Qd = a - b*P\n    # Supply: Qs = c + d*P\n    # Solve for P where Qd = Qs\n    # P = (a - c) / (b + d)\n    return (a - c) / (b + d)"
+        }
+      ],
+      "content": "<h1>Supply, Demand, and Market Equilibrium in a Globalized Economy</h1>\n<h2>1. Global Supply Chains and Market Equilibrium</h2>\n<p>Global supply chains introduce additional layers of cost, time, and risk that shift both supply and demand curves. Changes in transportation costs, labor availability, and geopolitical events can shift the supply curve, while consumer preferences and income changes affect demand. Understanding these shifts is essential for analyzing market equilibrium in a global context.</p>\n<h2>2. Case Study: Semiconductor Shortage</h2>\n<p>The recent semiconductor shortage illustrates how disruptions in a key component can shift the supply curve leftward, raising prices and reducing quantity. Factors such as pandemic‑related factory shutdowns, geopolitical tensions, and sudden demand spikes for electronics all contributed to a supply shock. Analyzing the shift helps predict price changes and informs policy responses.</p>\n<h2>3. Trade Policies and Market Outcomes</h2>\n<p>Trade policies—tariffs, quotas, and subsidies—directly affect supply and demand. A tariff on imported goods raises the effective price, shifting the supply curve upward (or left) for domestic consumers, while a subsidy can shift the supply curve downwards, increasing quantity supplied. Understanding these effects helps evaluate policy impacts on market equilibrium.</p>\n<h2>4. Applying Analysis to Policy Decisions</h2>\n<p>By applying demand‑supply analysis, students can evaluate policy proposals, such as adjusting tariffs on imported electronics or providing subsidies for domestic production. The analysis helps predict how price and quantity will respond, guiding evidence‑based decision making.</p>\n<pre><code class=\"language-python\">def equilibrium_price(a, b, c, d):\n    # Demand: Qd = a - b*P\n    # Supply: Qs = c + d*P\n    # Solve for P where Qd = Qs\n    # P = (a - c) / (b + d)\n    return (a - c) / (b + d)\n</code></pre>"
+    },
+    {
+      "chapterTitle": "Foundations of Micro and Macro Economic Analysis",
+      "lessonTitle": "Market Structures and Competitive Strategy",
+      "estimatedTimeMins": 45,
+      "sections": [
+        {
+          "heading": "What Are Market Structures?",
+          "content": "Economists classify markets based on the number of firms, product differentiation, and barriers to entry. The four canonical structures are: perfect competition, monopolistic competition, oligopoly, and monopoly."
+        },
+        {
+          "heading": "Key Characteristics of Each Structure",
+          "content": "Each structure has distinct features regarding the number of firms, product differentiation, and entry barriers."
+        },
+        {
+          "heading": "Real‑World Applications",
+          "content": "Examples include tech platforms (e.g., Google, Facebook) as monopolistic competition, the airline industry as an oligopoly, pharmaceutical markets as oligopolies or monopolies due to patents, and utility companies as natural monopolies."
+        },
+        {
+          "heading": "Game‑Theoretic Reasoning in Oligopoly",
+          "content": "Firms in an oligopoly anticipate rivals' actions. A simple Courcour duopoly model shows how each firm chooses output to maximize profit given the other’s output. The following Python code computes the Nash equilibrium for a linear demand and constant marginal cost."
+        }
+      ],
+      "examples": [
+        "Perfect competition: wheat farmers in a commodity market where many producers sell identical products.",
+        "Monopolistic competition: coffee shops in a city offering differentiated experiences.",
+        "Oligopoly: major airlines (American, Delta, United) competing on routes and pricing.",
+        "Monopoly: a regional electricity provider with exclusive rights to supply power."
+      ],
+      "assessmentQuestions": [
+        "Multiple Choice: Which market structure is characterized by many firms selling identical products with low barriers to entry?\\nA) Monopoly\\nB) Oligopoly\\nC) Perfect Competition\\nD) Monopolistic Competition",
+        "Short Answer: Explain why pharmaceutical markets often exhibit characteristics of both oligopoly and monopoly.",
+        "Scenario: A new tech platform enters a market dominated by a few large firms. Using game‑theoretic reasoning, what strategies might the incumbent firms adopt to maintain market share?",
+        "Multiple Choice: In a Courcour duopoly with linear demand, what condition defines the Nash equilibrium?\\nA) Firms maximize total industry profit.\\nB) Each firm’s output maximizes its own profit given the other’s output.\\nC) Firms collude to set prices.\\nD) Firms ignore each other's actions.",
+        "Short Answer: Identify two real‑world examples of monopolistic competition and describe the key differentiating factor."
+      ],
+      "codeExamples": [
+        {
+          "language": "python",
+          "description": "Demonstrates a Courcour duopoly model and computes the Nash equilibrium, supporting the objective of using game‑theoretic reasoning in oligopolistic markets.",
+          "code": "import sympy as sp\n\n# Parameters\n a, b = 100, 1   # demand: P = a - b*Q\n c = 10          # marginal cost\n\n# Variables: quantities of firm 1 and firm 2\n q1, q2 = sp.symbols('q1 q2', nonnegative=True)\n\n# Profit functions\n P = a - b*(q1+q2)\n π1 = (P - c)*q1\n π2 = (P - c)*q2\n\n# Best‑response functions (first‑order conditions)\n br1 = sp.diff(π1, q1)\n br2 = sp.diff(π2, q2)\n\n# Solve for Nash equilibrium\n solution = sp.solve([br1, br2], (q1, q2))\n print('Nash equilibrium quantities:', solution)"
+        }
+      ],
+      "content": "<h1>Market Structures and Competitive Strategy</h1>\n<p>Understanding how markets are organized helps explain why firms behave the way they do. This lesson explores four primary market structures and introduces game‑theoretic tools for analyzing oligopolistic competition.</p>\n<h2>1. What Are Market Structures?</h2>\n<p>Economists classify markets based on the number of firms, product differentiation, and barriers to entry. The four canonical structures are:</p>\n<ul>\n<li>Perfect competition</li>\n<li>Monopolistic competition</li>\n<li>Oligopoly</li>\n<li>Monopoly</li>\n</ul>\n<h2>2. Key Characteristics of Each Structure</h2>\n<p>Each structure has distinct features:</p>\n<table>\n<thead><tr><th scope=\"col\">Structure</th><th scope=\"col\">Number of Firms</th><th scope=\"col\">Product Differentiation</th><th scope=\"col\">Barriers to Entry</th></tr></thead>\n<tbody>\n<tr><td>Perfect Competition</td><td>Many</td><td>Homogeneous</td><td>Low</td></tr>\n<tr><td>Monopolistic Competition</td><td>Many</td><td>Differentiated</td><td>Low‑moderate</td></tr>\n<tr><td>Oligopoly</td><td>Few</td><td>Can be homogeneous or differentiated</td><td>High</td></tr>\n<tr><td>Monopoly</td><td>One</td><td>Unique</td><td>Very high</td></tr>\n</tbody>\n</table>\n<h2>3. Real‑World Applications</h2>\n<p>These structures appear in many industries:</p>\n<ul>\n<li>Tech platforms (e.g., Google, Facebook) illustrate monopolistic competition with differentiated digital services.</li>\n<li>Airline industry (e.g., American, Delta, United) exemplifies an oligopoly with high entry barriers and strategic pricing.</li>\n<li>Pharmaceutical markets (e.g., Pfizer, Merck) often function as monopolies or oligopolies due to patents and R&D costs.</li>\n<li>Utility companies (e.g., electricity providers) are classic natural‑monopoly cases.</li>\n</ul>\n<h2>4. Game‑Theoretic Reasoning in Oligopoly</h2>\n<p>Firms in an oligopoly anticipate rivals' actions. A simple Courcour duopoly model shows how each firm chooses output to maximize profit given the other’s output. The following Python code computes the Nash equilibrium for a linear demand and constant marginal cost.</p>\n<pre><code class=\"language-python\">import sympy as sp\n\n# Parameters\n a, b = 100, 1   # demand: P = a - b*Q\n c = 10          # marginal cost\n\n# Variables: quantities of firm 1 and firm 2\n q1, q2 = sp.symbols('q1 q2', nonnegative=True)\n\n# Profit functions\n P = a - b*(q1+q2)\n π1 = (P - c)*q1\n π2 = (P - c)*q2\n\n# Best‑response functions (first‑order conditions)\n br1 = sp.diff(π1, q1)\n br2 = sp.diff(π2, q2)\n\n# Solve for Nash equilibrium\n solution = sp.solve([br1, br2], (q1, q2))\n print('Nash equilibrium quantities:', solution)\n</code></pre>\n<p>Running this script yields the quantities each firm would produce if both act rationally, illustrating the strategic interdependence characteristic of oligopolistic markets.</p>"
+    },
+    {
+      "chapterTitle": "Foundations of Micro and Macro Economic Analysis",
+      "lessonTitle": "Fiscal Policy, Public Debt, and Economic Stabilization",
+      "estimatedTimeMins": 45,
+      "sections": [
+        {
+          "heading": "The Role of Fiscal Policy in Macroeconomic Stabilization",
+          "content": "Fiscal policy involves government decisions on taxation and public spending to influence aggregate demand. During downturns, expansionary fiscal policy—higher spending or tax cuts—aims to boost consumption and investment, while contractionary policy can cool an overheating economy."
+        },
+        {
+          "heading": "Understanding the Fiscal Multiplier",
+          "content": "The fiscal multiplier measures the change in total output resulting from a change in government spending or taxes. A multiplier greater than 1 indicates that each dollar of spending generates more than a dollar in economic activity. The size of the multiplier depends on factors such as the marginal propensity to consume, openness of the economy, and monetary policy stance."
+        },
+        {
+          "heading": "Case Study: COVID‑19 Fiscal Stimulus",
+          "content": "During the COVID‑19 pandemic, many governments implemented large stimulus packages. For example, the United States passed the CARES Act, providing $2.2 trillion in direct payments, unemployment benefits, and business loans. Germany expanded its short‑time work scheme (Kurzarbeit) to preserve jobs. These measures illustrate how fiscal stimulus can stabilize income and prevent deeper recessions."
+        },
+        {
+          "heading": "Evaluating Policy Effectiveness",
+          "content": "Effectiveness is assessed by comparing projected multiplier effects with actual outcomes, considering debt sustainability, and examining distributional impacts. Policymakers must balance short‑term stabilization with long‑term fiscal health."
+        }
+      ],
+      "examples": [
+        "The 2009 American Recovery and Reinvestment Act (ARRA) in the United States, which aimed to boost GDP by $300‑$400 billion through infrastructure and tax credits.",
+        "Germany's Kurzarbeit program during COVID‑19, which subsidized wages to maintain employment levels.",
+        "Japan's fiscal response to the 2011 earthquake and tsunami, combining direct spending and tax relief.",
+        "The United Kingdom's furlough scheme in 2020, providing wage subsidies to prevent mass layoffs."
+      ],
+      "assessmentQuestions": [
+        "Multiple Choice: Which of the following best describes a fiscal multiplier greater than 1? A) Each dollar of spending reduces GDP by less than a dollar. B) Each dollar of spending increases GDP by more than a dollar. C) Each dollar of spending has no effect on GDP. D) Each dollar of spending reduces GDP.",
+        "Short Answer: Explain how a high marginal propensity to consume (MPC) influences the size of the fiscal multiplier.",
+        "Scenario: A country facing a recession decides to increase government spending by $100 billion. If the estimated multiplier is 1.8, what is the expected increase in GDP? Show your calculation.",
+        "Multiple Choice: Which of the following was a primary goal of the CARES Act? A) Reduce inflation. B) Increase unemployment benefits. C) Reduce the national debt. D) Increase export tariffs."
+      ],
+      "codeExamples": [
+        {
+          "language": "python",
+          "description": "Calculates the fiscal multiplier effect for a given change in government spending and a specified multiplier.",
+          "code": "def fiscal_multiplier(change_spending, multiplier):\n    \"\"\"Calculate the change in GDP given a change in government spending.\n    Args:\n        change_spending (float): Change in government spending (e.g., 100e9 for $100 billion).\n        multiplier (float): Estimated fiscal multiplier.\n    Returns:\n        float: Estimated change in GDP.\n    \"\"\"\n    return change_spending * multiplier\n\n# Example: $100 billion increase with a multiplier of 1.8\nchange = 100e9\nmult = 1.8\nprint(f\"Estimated GDP increase: ${fiscal_multiplier(change, mult)/1e9:.1f} billion\")"
+        }
+      ],
+      "content": "<h1>Fiscal Policy, Public Debt, and Economic Stabilization</h1>\n<p>Fiscal policy involves government decisions on taxation and public spending to influence aggregate demand. During downturns, expansionary fiscal policy—higher spending or tax cuts—aims to boost consumption and investment, while contractionary policy can cool an overheating economy.</p>\n<h2>1. Role of Fiscal Policy in Stabilization</h2>\n<p>Governments use fiscal tools to stabilize the economy by adjusting spending and taxes to influence aggregate demand.</p>\n<h2>2. Understanding the Fiscal Multiplier</h2>\n<p>The fiscal multiplier measures the change in total output resulting from a change in government spending or taxes. A multiplier greater than 1 indicates that each dollar of spending generates more than a dollar in economic activity.</p>\n<pre><code class=\"language-python\">def fiscal_multiplier(change_spending, multiplier):\n    \"\"\"Calculate the change in GDP given a change in government spending.\n    Args:\n        change_spending (float): Change in government spending (e.g., 100e9 for $100 billion).\n        multiplier (float): Estimated fiscal multiplier.\n    Returns:\n        float: Estimated change in GDP.\n    \"\"\"\n    return change_spending * multiplier\n\n# Example: $100 billion increase with a multiplier of 1.8\nchange = 100e9\nmult = 1.8\nprint(f\"Estimated GDP increase: ${fiscal_multiplier(change, mult)/1e9:.1f} billion\")\n</code></pre>\n<h2>3. Case Study: COVID‑19 Fiscal Stimulus</h2>\n<p>During the COVID‑19 pandemic, many governments implemented large stimulus packages. The United States passed the CARES Act, providing $2.2 trillion in direct payments, unemployment benefits, and business loans. Germany expanded its short‑time work scheme (Kurzarbeit) to preserve jobs. These measures illustrate how fiscal stimulus can stabilize income and prevent deeper recessions.</p>\n<h2>4. Evaluating Policy Effectiveness</h2>\n<p>Effectiveness is assessed by comparing projected multiplier effects with actual outcomes, considering debt sustainability, and examining distributional impacts. Policymakers must balance short‑term stabilization with long‑term fiscal health.</p>"
+    },
+    {
+      "chapterTitle": "Foundations of Micro and Macro Economic Analysis",
+      "lessonTitle": "International Trade and Comparative Advantage",
+      "estimatedTimeMins": 45,
+      "sections": [
+        {
+          "heading": "1. Theory of Comparative Advantage",
+          "content": "The concept of comparative advantage explains why countries specialize in producing goods for which they have the lowest opportunity cost, leading to mutually beneficial trade. Even if one country is more productive in all goods, both can benefit by focusing on their comparative strengths."
+        },
+        {
+          "heading": "2. Real‑World Trade Patterns",
+          "content": "Real‑world trade data often reflect comparative advantage. For example, Brazil exports coffee and soybeans, while Germany exports automobiles and machinery. These patterns arise from differences in resource endowments, technology, and labor skills."
+        },
+        {
+          "heading": "3. Trade Policies, Tariffs, and Agreements",
+          "content": "Tariffs raise the cost of imported goods, potentially reducing the benefits of comparative advantage. Trade agreements, such as the USMCA, aim to lower barriers, allowing countries to capitalize on their comparative strengths. Analyzing tariff impacts requires comparing pre‑ and post‑tariff price and quantity data."
+        },
+        {
+          "heading": "4. Developing Policy Recommendations",
+          "content": "Policymakers can enhance competitiveness by investing in education, infrastructure, and technology that strengthen a country's comparative advantage. Targeted subsidies, trade facilitation, and strategic negotiations can improve market access and reduce trade barriers."
+        }
+      ],
+      "examples": [
+        "Brazil's export of coffee versus the United States' export of aircraft illustrates comparative advantage based on climate and technology.",
+        "The impact of a 25% tariff on steel imports in the United States shows how protectionist measures can reduce consumer welfare and increase production costs.",
+        "The USMCA agreement illustrates how reducing trade barriers can increase trade volumes between the United States, Mexico, and Canada.",
+        "A comparative analysis of the United Kingdom's financial services versus India's IT services demonstrates specialization based on human capital."
+      ],
+      "assessmentQuestions": [
+        "Multiple‑choice: Which of the following best describes comparative advantage? A) Higher absolute productivity B) Lower opportunity cost C) Higher total output D) Greater market share",
+        "Short answer: Explain how a tariff on imported steel can affect domestic consumers and producers.",
+        "Scenario: Country X has a lower opportunity cost for producing wheat than Country Y, but higher for producing textiles. Which good should each country specialize in and why?",
+        "Multiple‑choice: Which policy would most likely enhance a country's comparative advantage in high‑tech manufacturing? A) Increase tariffs on raw materials B) Invest in STEM education C) Reduce export subsidies D) Impose import quotas"
+      ],
+      "codeExamples": [
+        {
+          "language": "python",
+          "description": "Calculates opportunity costs for two countries and determines which has a comparative advantage in a given good.",
+          "code": "def opportunity_cost(good1, good2):\n    \"\"\"Return the opportunity cost of producing good1 in terms of good2.\"\"\"\n    return good1 / good2\n\n# Country A: 10 units of wheat, 5 units of cloth\n# Country B: 6 units of wheat, 3 units of cloth\n\na_wheat, a_cloth = 10, 5\nb_wheat, b_cloth = 6, 3\n\n# Opportunity cost of wheat in terms of cloth\ncost_a = opportunity_cost(a_wheat, a_cloth)  # wheat per cloth for Country A\ncost_b = opportunity_cost(b_wheat, b_cloth)  # wheat per cloth for Country B\n\nif cost_a < cost_b:\n    result = \"Country A has comparative advantage in wheat\"\nelse:\n    result = \"Country B has comparative advantage in wheat\"\n\nprint(result)"
+        }
+      ],
+      "content": "<h1>International Trade and Comparative Advantage</h1>\n<h2>1. Theory of Comparative Advantage</h2>\n<p>The concept of comparative advantage explains why countries specialize in producing goods for which they have the lowest opportunity cost, leading to mutually beneficial trade. Even if one country is more productive in all goods, both can benefit by focusing on their comparative strengths.</p>\n<pre><code class=\"language-python\">def opportunity_cost(good1, good2):\n    \"\"\"Return the opportunity cost of producing good1 in terms of good2.\"\"\"\n    return good1 / good2\n\n# Country A: 10 units of wheat, 5 units of cloth\n# Country B: 6 units of wheat, 3 units of cloth\n\na_wheat, a_cloth = 10, 5\nb_wheat, b_cloth = 6, 3\n\n# Opportunity cost of wheat in terms of cloth\ncost_a = opportunity_cost(a_wheat, a_cloth)  # wheat per cloth for Country A\ncost_b = opportunity_cost(b_wheat, b_cloth)  # wheat per cloth for Country B\n\nif cost_a < cost_b:\n    result = \"Country A has comparative advantage in wheat\"\nelse:\n    result = \"Country B has comparative advantage in wheat\"\n\nprint(result)</code></pre>\n<h2>2. Real‑World Trade Patterns</h2>\n<p>Real‑world trade data often reflect comparative advantage. For example, Brazil exports coffee and soybeans, while Germany exports automobiles and machinery. These patterns arise from differences in resource endowments, technology, and labor skills.</p>\n<h2>3. Trade Policies, Tariffs, and Agreements</h2>\n<p>Tariffs raise the cost of imported goods, potentially reducing the benefits of comparative advantage. Trade agreements, such as the USMCA, aim to lower barriers, allowing countries to capitalize on their comparative strengths. Analyzing tariff impacts requires comparing pre‑ and post‑tariff price and quantity data.</p>\n<h2>4. Developing Policy Recommendations</h2>\n<p>Policymakers can enhance competitiveness by investing in education, infrastructure, and technology that strengthen a country's comparative advantage. Targeted subsidies, trade facilitation, and strategic negotiations can improve market access and reduce trade barriers.</p>"
+    },
+    {
+      "chapterTitle": "Foundations of Micro and Macro Economic Analysis",
+      "lessonTitle": "Analyzing Macroeconomic Indicators for Policy Decision‑Making",
+      "estimatedTimeMins": 45,
+      "sections": [
+        {
+          "heading": "Key Macroeconomic Indicators",
+          "content": "Gross Domestic Product (GDP), inflation, and unemployment are the core indicators used to assess the health of an economy. GDP quantifies total output, inflation measures price level changes, and unemployment reflects labor market slack. Understanding how each is calculated and what it signals is essential for policy analysis."
+        },
+        {
+          "heading": "Interpreting Indicators in Current Contexts",
+          "content": "Interpretation requires comparing current data to historical trends, peer economies, and policy targets. For example, a 3% annual GDP growth may be strong for a developing economy but modest for a mature economy. Contextual analysis includes considering seasonality, structural changes, and external shocks."
+        },
+        {
+          "heading": "Evaluating Monetary and Fiscal Policy Decisions",
+          "content": "Monetary policy (interest rates, quantitative easing) and fiscal policy (government spending, taxation) are tools to influence macro indicators. Evaluating decisions involves linking policy levers to expected changes in GDP, inflation, and unemployment, and weighing trade‑offs such as inflation versus employment."
+        },
+        {
+          "heading": "Forecasting and Problem‑Set Strategies",
+          "content": "Forecasting combines historical data, econometric models, and judgment. Simple forecasting techniques include growth‑rate extrapolation and inflation‑adjusted projections. The following Python snippet demonstrates how to calculate a year‑over‑year inflation rate from CPI data, supporting objective 1 and 3.\n<pre><code class=\"language-python\"># Calculate year‑over‑year inflation rate\ncpi_current = 112.5  # Current Consumer Price Index\ncpi_previous = 108.0  # CPI one year ago\ninflation_rate = ((cpi_current - cpi_previous) / cpi_previous) * 100\nprint(f\"Year‑over‑year inflation: {inflation_rate:.2f}%\")\n</code></pre>"
+        }
+      ],
+      "examples": [
+        "Analyzing the United States Q2 2024 GDP growth of 2.1% and its implications for Federal Reserve interest‑rate decisions.",
+        "Evaluating Brazil's 2023 inflation rate of 4.2% against its inflation target and the resulting fiscal policy adjustments.",
+        "Assessing Spain's unemployment rate of 12.5% in 2024 and the impact of European Central Bank monetary policy.",
+        "Forecasting the impact of a proposed $200 billion fiscal stimulus on projected GDP growth for the next fiscal year."
+      ],
+      "assessmentQuestions": [
+        "Multiple‑choice: If a country’s GDP growth slows from 3.5% to 1.8% while inflation rises from 2% to 5%, which policy is most likely to be adopted? A) Tighten monetary policy B) Increase government spending C) Reduce taxes D) Maintain status quo",
+        "Short answer: Explain how a rise in unemployment can affect inflation according to the Phillips curve.",
+        "Scenario: Given a CPI of 115.0 this year and 110.0 last year, calculate the year‑over‑year inflation rate. Show your work.",
+        "Multiple‑choice: Which of the following best describes the relationship between fiscal stimulus and short‑term GDP growth? A) Directly proportional B) Inversely proportional C) No relationship D) Depends on monetary policy"
+      ],
+      "codeExamples": [
+        {
+          "language": "python",
+          "description": "Calculates year‑over‑year inflation from CPI values, supporting the objective of interpreting macro indicators.",
+          "code": "# Calculate year‑over‑year inflation rate\ncpi_current = 112.5  # Current Consumer Price Index\ncpi_previous = 108.0  # CPI one year ago\ninflation_rate = ((cpi_current - cpi_previous) / cpi_previous) * 100\nprint(f\"Year‑over‑year inflation: {inflation_rate:.2f}%\")"
+        },
+        {
+          "language": "python",
+          "description": "Simple linear projection of GDP growth using a base year and growth rate, supporting forecasting objectives.",
+          "code": "# Project next year's GDP using a growth rate\nbase_gdp = 21.5  # trillion dollars\ngrowth_rate = 0.025  # 2.5% growth\nnext_year_gdp = base_gdp * (1 + growth_rate)\nprint(f\"Projected GDP for next year: ${next_year_gdp:.2f} trillion\")"
+        }
+      ],
+      "content": "<h1>Analyzing Macroeconomic Indicators for Policy Decision‑Making</h1>\n<h2>Key Macroeconomic Indicators</h2>\n<p>Gross Domestic Product (GDP), inflation, and unemployment are the core metrics used to assess economic health. GDP measures total output, inflation tracks price changes, and unemployment reflects labor market conditions.</p>\n<h2>Interpreting Indicators in Context</h2>\n<p>Interpretation requires comparing current data to historical trends and peer economies. For instance, a 3% GDP growth may be strong for a developing economy but modest for a mature one. Contextual factors such as seasonality, structural changes, and external shocks must be considered.</p>\n<h2>Evaluating Monetary and Fiscal Policy Decisions</h2>\n<p>Monetary policy (interest rates, quantitative easing) and fiscal policy (government spending, taxation) influence macro indicators. Evaluating decisions involves linking policy levers to expected changes in GDP, inflation, and unemployment, and weighing trade‑offs such as inflation versus employment.</p>\n<h2>Forecasting and Problem‑Set Strategies</h2>\n<p>Forecasting combines historical data, simple models, and judgment. Below is a Python example that calculates a year‑over‑year inflation rate from CPI data, supporting the interpretation of macro indicators and forecasting.</p>\n<pre><code class=\"language-python\"># Calculate year‑over‑year inflation rate\ncpi_current = 112.5  # Current Consumer Price Index\ncpi_previous = 108.0  # CPI one year ago\ninflation_rate = ((cpi_current - cpi_previous) / cpi_previous) * 100\nprint(f\"Year‑over‑year inflation: {inflation_rate:.2f}%\")\n</code></pre>"
+    }
+  ]
+}
